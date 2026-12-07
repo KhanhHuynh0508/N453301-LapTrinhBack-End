@@ -36,11 +36,11 @@ API chạy tại `http://localhost:5000`.
 
 Bảng `courses`, `registrations` (khoá ngoại, `CHECK` 3 trạng thái, `UNIQUE (member_id, course_id)`). Dữ liệu mẫu: 5 thành viên, 4 khoá, 7 đăng ký.
 
-![Các bảng](docs/images/01-schema-tables.png)
-![Dữ liệu registrations](docs/images/02-seed-registrations.png)
-![Truy vấn (a)](docs/images/03-query-a-confirmed.png)
-![Truy vấn (b)](docs/images/04-query-b-count-per-course.png)
-![Truy vấn (c)](docs/images/05-query-c-no-registration.png)
+![Các bảng](docs/images/01-schema-tables.PNG)
+![Dữ liệu registrations](docs/images/02-seed-registrations.PNG)
+![Truy vấn (a)](docs/images/03-query-a-confirmed.PNG)
+![Truy vấn (b)](docs/images/04-query-b-count-per-course.PNG)
+![Truy vấn (c)](docs/images/05-query-c-no-registration.PNG)
 
 ## Phần 2 — Thiết kế REST API
 
@@ -52,9 +52,9 @@ Lệnh kiểm thử: [docs/requests.md](docs/requests.md). Endpoint đã cài đ
 
 | Chức năng | Kết quả |
 |---|---|
-| GET danh sách (200) | ![](docs/images/06-api-get-registrations-200.png) |
-| POST tạo đăng ký (201) | ![](docs/images/07-api-post-registration-201.png) |
-| POST trùng (409) | ![](docs/images/08-api-post-duplicate-409.png) |
-| PATCH xác nhận (200) | ![](docs/images/09-api-patch-confirm-200.png) |
-| DELETE huỷ (204) | ![](docs/images/10-api-delete-cancel-204.png) |
-| GET khoá không tồn tại (404) | ![](docs/images/11-api-get-course-not-found-404.png) |
+| GET danh sách (200) | ![](docs/images/06-api-get-registrations-200.PNG) |
+| POST tạo đăng ký (201) | ![](docs/images/07-api-post-registration-201.PNG) |
+| POST trùng (409) | ![](docs/images/08-api-post-duplicate-409.PNG) |
+| PATCH xác nhận (200) | ![](docs/images/09-api-patch-confirm-200.PNG) |
+| DELETE huỷ (204) | ![](docs/images/10-api-delete-cancel-204.PNG) |
+| GET khoá không tồn tại (404) | ![](docs/images/11-api-get-course-not-found-404.PNG) |
